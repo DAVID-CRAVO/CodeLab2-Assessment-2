@@ -1,0 +1,8 @@
+obj/
+.vs/
+*.pdb
+*.obj
+*.exe
+*.ilk
+*.vcxproj.user
+api_key.txt
